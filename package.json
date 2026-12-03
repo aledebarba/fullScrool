@@ -60,10 +60,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/alexandresouza/fullScrool.git"
+    "url": "https://github.com/aledebarba/fullScrool.git"
   },
   "bugs": {
-    "url": "https://github.com/alexandresouza/fullScrool/issues"
+    "url": "https://github.com/aledebarba/fullScrool/issues"
   },
-  "homepage": "https://github.com/alexandresouza/fullScrool#readme"
+  "homepage": "https://github.com/aledebarba/fullScrool#readme"
 }
