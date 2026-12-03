@@ -1,0 +1,69 @@
+{
+  "name": "fullscrool",
+  "version": "1.0.0",
+  "description": "Full-screen vertical scroll component with infinite loop support, smooth GSAP animations, and accessibility features",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.cjs.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts,.tsx",
+    "prepack": "pnpm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "gsap": ">=3.12.0",
+    "@use-gesture/react": ">=10.3.0",
+    "@react-spring/web": ">=9.7.0",
+    "@uidotdev/usehooks": ">=2.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@use-gesture/react": "^10.3.0",
+    "@react-spring/web": "^9.7.0",
+    "@uidotdev/usehooks": "^2.4.0",
+    "gsap": "^3.12.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "fullscreen",
+    "scroll",
+    "vertical",
+    "carousel",
+    "slider",
+    "gsap",
+    "animation",
+    "loop",
+    "infinite",
+    "react",
+    "component"
+  ],
+  "author": "Alexandre Souza",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandresouza/fullScrool.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alexandresouza/fullScrool/issues"
+  },
+  "homepage": "https://github.com/alexandresouza/fullScrool#readme"
+}
