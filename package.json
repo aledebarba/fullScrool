@@ -21,7 +21,7 @@
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src --ext .ts,.tsx",
-    "prepack": "pnpm run build"
+    "prepare": "echo 'Dist already built' && exit 0"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
